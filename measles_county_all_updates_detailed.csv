@@ -66,10 +66,12 @@ location_name,location_id,location_type,date,outcome_type,value
 "Allen, Indiana",18003,county,2026-10-16,case_local,1
 "Allen, Indiana",18003,county,2026-10-30,case_lab-confirmed,3
 "Allen, Indiana",18003,county,2026-10-30,case_local,3
-"Allen, Indiana",18003,county,2026-11-06,case_lab-confirmed,14
-"Allen, Indiana",18003,county,2026-11-06,case_local,14
-"Allen, Indiana",18003,county,2026-12-02,case_lab-confirmed,42
-"Allen, Indiana",18003,county,2026-12-02,case_local,42
+"Allen, Indiana",18003,county,2026-11-06,case_lab-confirmed,3
+"Allen, Indiana",18003,county,2026-11-06,case_local,3
+"Allen, Indiana",18003,county,2026-11-24,case_lab-confirmed,11
+"Allen, Indiana",18003,county,2026-11-24,case_local,11
+"Allen, Indiana",18003,county,2026-12-02,case_lab-confirmed,31
+"Allen, Indiana",18003,county,2026-12-02,case_local,31
 "Allen, Kentucky",21003,county,2026-11-06,case_lab-confirmed,1
 "Allen, Kentucky",21003,county,2026-11-06,case_local,1
 "Allen, Kentucky",21003,county,2026-11-13,case_lab-confirmed,1
