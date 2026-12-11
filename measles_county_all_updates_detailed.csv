@@ -35,6 +35,12 @@ location_name,location_id,location_type,date,outcome_type,value
 "Adams, Indiana",18001,county,2026-12-02,case_local,27
 "Adams, Indiana",18001,county,2026-12-04,case_lab-confirmed,5
 "Adams, Indiana",18001,county,2026-12-04,case_local,5
+"Adams, Indiana",18001,county,2026-12-07,case_lab-confirmed,2
+"Adams, Indiana",18001,county,2026-12-07,case_local,2
+"Adams, Indiana",18001,county,2026-12-09,case_lab-confirmed,1
+"Adams, Indiana",18001,county,2026-12-09,case_local,1
+"Adams, Indiana",18001,county,2026-12-11,case_lab-confirmed,2
+"Adams, Indiana",18001,county,2026-12-11,case_local,2
 "Adams, Pennsylvania",42001,county,2026-08-31,case_lab-confirmed,1
 "Adams, Pennsylvania",42001,county,2026-08-31,case_local,1
 "Alachua, Florida",12001,county,2026-01-25,case_lab-confirmed,1
@@ -78,6 +84,16 @@ location_name,location_id,location_type,date,outcome_type,value
 "Allen, Indiana",18003,county,2026-12-02,case_local,31
 "Allen, Indiana",18003,county,2026-12-04,case_lab-confirmed,7
 "Allen, Indiana",18003,county,2026-12-04,case_local,7
+"Allen, Indiana",18003,county,2026-12-07,case_lab-confirmed,1
+"Allen, Indiana",18003,county,2026-12-07,case_local,1
+"Allen, Indiana",18003,county,2026-12-08,case_lab-confirmed,2
+"Allen, Indiana",18003,county,2026-12-08,case_local,2
+"Allen, Indiana",18003,county,2026-12-09,case_lab-confirmed,1
+"Allen, Indiana",18003,county,2026-12-09,case_local,1
+"Allen, Indiana",18003,county,2026-12-10,case_lab-confirmed,3
+"Allen, Indiana",18003,county,2026-12-10,case_local,3
+"Allen, Indiana",18003,county,2026-12-11,case_lab-confirmed,3
+"Allen, Indiana",18003,county,2026-12-11,case_local,3
 "Allen, Kentucky",21003,county,2026-11-06,case_lab-confirmed,1
 "Allen, Kentucky",21003,county,2026-11-06,case_local,1
 "Allen, Kentucky",21003,county,2026-11-13,case_lab-confirmed,1
@@ -85,6 +101,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Allen, Ohio",39003,county,2025-03-14,case_imported,1
 "Allen, Ohio",39003,county,2025-03-14,case_lab-confirmed,1
 "Allen, Ohio",39003,county,2025-03-14,case_unvaccinated,1
+"Allen, Ohio",39003,county,2026-12-10,case_lab-confirmed,1
+"Allen, Ohio",39003,county,2026-12-10,case_local,1
 "Anchorage, Alaska",2020,county,2025-01-16,case_imported,1
 "Anchorage, Alaska",2020,county,2025-01-16,case_lab-confirmed,1
 "Anchorage, Alaska",2020,county,2025-01-16,case_unvaccinated,1
@@ -129,6 +147,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Armstrong, Pennsylvania",42005,county,2026-10-16,case_local,1
 "Armstrong, Pennsylvania",42005,county,2026-11-06,case_lab-confirmed,1
 "Armstrong, Pennsylvania",42005,county,2026-11-06,case_local,1
+"Armstrong, Pennsylvania",42005,county,2026-12-11,case_lab-confirmed,2
+"Armstrong, Pennsylvania",42005,county,2026-12-11,case_local,2
 "Ashland, Ohio",39005,county,2026-09-29,case_lab-confirmed,1
 "Ashland, Ohio",39005,county,2026-09-29,case_local,1
 "Ashland, Ohio",39005,county,2026-11-04,case_lab-confirmed,7
@@ -137,6 +157,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Ashland, Ohio",39005,county,2026-11-24,case_local,5
 "Ashland, Ohio",39005,county,2026-12-02,case_lab-confirmed,2
 "Ashland, Ohio",39005,county,2026-12-02,case_local,2
+"Ashland, Ohio",39005,county,2026-12-10,case_lab-confirmed,1
+"Ashland, Ohio",39005,county,2026-12-10,case_local,1
 "Ashtabula, Ohio",39007,county,2025-02-24,case_imported,1
 "Ashtabula, Ohio",39007,county,2025-02-24,case_lab-confirmed,1
 "Ashtabula, Ohio",39007,county,2025-02-24,case_unvaccinated,1
@@ -210,8 +232,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Barren, Kentucky",21009,county,2026-09-04,case_local,5
 "Barron, Wisconsin",55005,county,2026-11-13,case_lab-confirmed,1
 "Barron, Wisconsin",55005,county,2026-11-13,case_local,1
-"Barron, Wisconsin",55005,county,2026-12-04,case_lab-confirmed,19
-"Barron, Wisconsin",55005,county,2026-12-04,case_local,19
+"Barron, Wisconsin",55005,county,2026-12-04,case_lab-confirmed,17
+"Barron, Wisconsin",55005,county,2026-12-04,case_local,17
+"Barron, Wisconsin",55005,county,2026-12-11,case_lab-confirmed,4
+"Barron, Wisconsin",55005,county,2026-12-11,case_local,4
 "Bath, Kentucky",21011,county,2026-10-16,case_lab-confirmed,1
 "Bath, Kentucky",21011,county,2026-10-16,case_local,1
 "Bath, Kentucky",21011,county,2026-10-23,case_lab-confirmed,13
@@ -226,6 +250,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Bath, Kentucky",21011,county,2026-12-01,case_local,5
 "Bath, Kentucky",21011,county,2026-12-04,case_lab-confirmed,2
 "Bath, Kentucky",21011,county,2026-12-04,case_local,2
+"Bath, Kentucky",21011,county,2026-12-11,case_lab-confirmed,11
+"Bath, Kentucky",21011,county,2026-12-11,case_local,11
 "Bear River, Utah",0,county,2025-09-22,case_lab-confirmed,1
 "Bear River, Utah",0,county,2025-09-22,case_local,1
 "Bear River, Utah",0,county,2025-09-22,case_unvaccinated,1
@@ -286,6 +312,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Berks, Pennsylvania",42011,county,2026-11-13,case_local,1
 "Berks, Pennsylvania",42011,county,2026-11-20,case_lab-confirmed,2
 "Berks, Pennsylvania",42011,county,2026-11-20,case_local,2
+"Berks, Pennsylvania",42011,county,2026-12-09,case_lab-confirmed,1
+"Berks, Pennsylvania",42011,county,2026-12-09,case_local,1
 "Berrien, Michigan",26021,county,2026-12-02,case_lab-confirmed,1
 "Berrien, Michigan",26021,county,2026-12-02,case_local,1
 "Berrien, Michigan",26021,county,2026-12-03,case_lab-confirmed,1
@@ -310,6 +338,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Blair, Pennsylvania",42013,county,2026-12-02,case_local,3
 "Blair, Pennsylvania",42013,county,2026-12-04,case_lab-confirmed,1
 "Blair, Pennsylvania",42013,county,2026-12-04,case_local,1
+"Blair, Pennsylvania",42013,county,2026-12-09,case_lab-confirmed,2
+"Blair, Pennsylvania",42013,county,2026-12-09,case_local,2
 "Bonner, Idaho",16017,county,2025-08-20,case_lab-confirmed,1
 "Bonner, Idaho",16017,county,2025-08-20,case_local,1
 "Bonner, Idaho",16017,county,2025-08-20,case_unvaccinated,1
@@ -409,6 +439,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Burke, North Dakota",38013,county,2025-05-27,case_imported,1
 "Burke, North Dakota",38013,county,2025-05-27,case_lab-confirmed,1
 "Burke, North Dakota",38013,county,2025-05-27,case_unvaccinated,1
+"Burnett, Wisconsin",55013,county,2026-12-08,case_lab-confirmed,1
+"Burnett, Wisconsin",55013,county,2026-12-08,case_local,1
+"Burnett, Wisconsin",55013,county,2026-12-11,case_lab-confirmed,1
+"Burnett, Wisconsin",55013,county,2026-12-11,case_local,1
 "Butler, Pennsylvania",42019,county,2026-11-06,case_lab-confirmed,5
 "Butler, Pennsylvania",42019,county,2026-11-06,case_local,5
 "Butte, South Dakota",46019,county,2025-11-29,case_imported,1
@@ -498,6 +532,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Cattaraugus, New York",36009,county,2026-10-31,case_local,2
 "Cattaraugus, New York",36009,county,2026-11-14,case_lab-confirmed,3
 "Cattaraugus, New York",36009,county,2026-11-14,case_local,3
+"Cattaraugus, New York",36009,county,2026-12-05,case_lab-confirmed,1
+"Cattaraugus, New York",36009,county,2026-12-05,case_local,1
 "Cayuga, New York",36011,county,2026-09-08,case_lab-confirmed,1
 "Cayuga, New York",36011,county,2026-09-08,case_local,1
 "Cayuga, New York",36011,county,2026-10-17,case_lab-confirmed,1
@@ -557,6 +593,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Central Region, Virginia",0,county,2026-11-24,case_local,8
 "Central Region, Virginia",0,county,2026-12-01,case_lab-confirmed,2
 "Central Region, Virginia",0,county,2026-12-01,case_local,2
+"Central Region, Virginia",0,county,2026-12-10,case_lab-confirmed,7
+"Central Region, Virginia",0,county,2026-12-10,case_local,7
 "Central, Iowa",19,county,2025-05-23,case_lab-confirmed,1
 "Central, Iowa",19,county,2025-05-23,case_local,1
 "Central, Iowa",19,county,2025-05-23,case_unvaccinated,1
@@ -647,6 +685,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Centre, Pennsylvania",42027,county,2026-12-02,case_local,8
 "Centre, Pennsylvania",42027,county,2026-12-04,case_lab-confirmed,1
 "Centre, Pennsylvania",42027,county,2026-12-04,case_local,1
+"Centre, Pennsylvania",42027,county,2026-12-11,case_lab-confirmed,2
+"Centre, Pennsylvania",42027,county,2026-12-11,case_local,2
 "Charles, Maryland",24017,county,2026-08-24,case_lab-confirmed,1
 "Charles, Maryland",24017,county,2026-08-24,case_local,1
 "Charles, Maryland",24017,county,2026-08-24,case_unvaccinated,1
@@ -753,6 +793,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Chippewa, Wisconsin",55017,county,2026-12-01,case_local,1
 "Chippewa, Wisconsin",55017,county,2026-12-04,case_lab-confirmed,4
 "Chippewa, Wisconsin",55017,county,2026-12-04,case_local,4
+"Chippewa, Wisconsin",55017,county,2026-12-08,case_lab-confirmed,1
+"Chippewa, Wisconsin",55017,county,2026-12-08,case_local,1
+"Chippewa, Wisconsin",55017,county,2026-12-11,case_lab-confirmed,4
+"Chippewa, Wisconsin",55017,county,2026-12-11,case_local,4
 "Christian, Kentucky",21047,county,2026-08-14,case_lab-confirmed,1
 "Christian, Kentucky",21047,county,2026-08-14,case_local,1
 "Christian, Kentucky",21047,county,2026-08-21,case_lab-confirmed,9
@@ -783,6 +827,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Christian, Kentucky",21047,county,2026-12-01,case_local,6
 "Christian, Kentucky",21047,county,2026-12-04,case_lab-confirmed,5
 "Christian, Kentucky",21047,county,2026-12-04,case_local,5
+"Christian, Kentucky",21047,county,2026-12-07,case_lab-confirmed,1
+"Christian, Kentucky",21047,county,2026-12-07,case_local,1
 "Christian, Missouri",29043,county,2026-11-05,case_lab-confirmed,1
 "Christian, Missouri",29043,county,2026-11-05,case_local,1
 "Clackamas, Oregon",41005,county,2026-01-16,case_lab-confirmed,1
@@ -855,6 +901,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Clark, Wisconsin",55019,county,2026-12-01,case_local,8
 "Clark, Wisconsin",55019,county,2026-12-04,case_lab-confirmed,6
 "Clark, Wisconsin",55019,county,2026-12-04,case_local,6
+"Clark, Wisconsin",55019,county,2026-12-08,case_lab-confirmed,14
+"Clark, Wisconsin",55019,county,2026-12-08,case_local,14
+"Clark, Wisconsin",55019,county,2026-12-11,case_lab-confirmed,23
+"Clark, Wisconsin",55019,county,2026-12-11,case_local,23
 "Clearfield, Pennsylvania",42033,county,2026-08-14,case_lab-confirmed,4
 "Clearfield, Pennsylvania",42033,county,2026-08-14,case_local,4
 "Clearfield, Pennsylvania",42033,county,2026-08-21,case_lab-confirmed,4
@@ -915,6 +965,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Clinton, Pennsylvania",42035,county,2026-12-02,case_local,8
 "Clinton, Pennsylvania",42035,county,2026-12-04,case_lab-confirmed,1
 "Clinton, Pennsylvania",42035,county,2026-12-04,case_local,1
+"Clinton, Pennsylvania",42035,county,2026-12-11,case_lab-confirmed,5
+"Clinton, Pennsylvania",42035,county,2026-12-11,case_local,5
 "Coastal Health District, Georgia",13,county,2026-01-12,case_imported,1
 "Coastal Health District, Georgia",13,county,2026-01-12,case_lab-confirmed,1
 "Coastal Health District, Georgia",13,county,2026-01-12,case_unvaccinated,1
@@ -985,8 +1037,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Columbia, Wisconsin",55021,county,2026-11-24,case_local,54
 "Columbia, Wisconsin",55021,county,2026-12-01,case_lab-confirmed,2
 "Columbia, Wisconsin",55021,county,2026-12-01,case_local,2
-"Columbia, Wisconsin",55021,county,2026-12-04,case_lab-confirmed,32
-"Columbia, Wisconsin",55021,county,2026-12-04,case_local,32
+"Columbia, Wisconsin",55021,county,2026-12-04,case_lab-confirmed,28
+"Columbia, Wisconsin",55021,county,2026-12-04,case_local,28
+"Columbia, Wisconsin",55021,county,2026-12-11,case_lab-confirmed,4
+"Columbia, Wisconsin",55021,county,2026-12-11,case_local,4
 "Contra Costa, California",6013,county,2025-12-24,case_lab-confirmed,1
 "Contra Costa, California",6013,county,2025-12-24,case_local,1
 "Cook, Illinois",17031,county,2025-04-25,case_imported,1
@@ -1013,6 +1067,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Coshocton, Ohio",39031,county,2026-11-24,case_local,3
 "Coshocton, Ohio",39031,county,2026-12-02,case_lab-confirmed,2
 "Coshocton, Ohio",39031,county,2026-12-02,case_local,2
+"Coshocton, Ohio",39031,county,2026-12-10,case_lab-confirmed,4
+"Coshocton, Ohio",39031,county,2026-12-10,case_local,4
 "Crawford, Pennsylvania",42039,county,2026-10-21,case_lab-confirmed,1
 "Crawford, Pennsylvania",42039,county,2026-10-21,case_local,1
 "Crawford, Pennsylvania",42039,county,2026-11-13,case_lab-confirmed,1
@@ -1025,6 +1081,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Crawford, Pennsylvania",42039,county,2026-11-25,case_local,5
 "Crawford, Pennsylvania",42039,county,2026-11-30,case_lab-confirmed,2
 "Crawford, Pennsylvania",42039,county,2026-11-30,case_local,2
+"Crawford, Pennsylvania",42039,county,2026-12-09,case_lab-confirmed,2
+"Crawford, Pennsylvania",42039,county,2026-12-09,case_local,2
 "Crawford, Wisconsin",55023,county,2026-11-13,case_lab-confirmed,1
 "Crawford, Wisconsin",55023,county,2026-11-13,case_local,1
 "Crawford, Wisconsin",55023,county,2026-11-24,case_lab-confirmed,12
@@ -1037,6 +1095,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Crow Wing, Minnesota",27035,county,2026-11-25,case_local,1
 "Crow Wing, Minnesota",27035,county,2026-12-03,case_lab-confirmed,1
 "Crow Wing, Minnesota",27035,county,2026-12-03,case_local,1
+"Crow Wing, Minnesota",27035,county,2026-12-10,case_lab-confirmed,5
+"Crow Wing, Minnesota",27035,county,2026-12-10,case_local,5
 "Cumberland, Pennsylvania",42041,county,2025-12-18,case_lab-confirmed,2
 "Cumberland, Pennsylvania",42041,county,2025-12-18,case_local,2
 "Cumberland, Pennsylvania",42041,county,2026-08-31,case_lab-confirmed,1
@@ -1099,10 +1159,14 @@ location_name,location_id,location_type,date,outcome_type,value
 "Dauphin, Pennsylvania",42043,county,2026-12-02,case_local,3
 "Dauphin, Pennsylvania",42043,county,2026-12-04,case_lab-confirmed,2
 "Dauphin, Pennsylvania",42043,county,2026-12-04,case_local,2
+"Dauphin, Pennsylvania",42043,county,2026-12-09,case_lab-confirmed,2
+"Dauphin, Pennsylvania",42043,county,2026-12-09,case_local,2
 "Daviess, Indiana",18027,county,2026-11-12,case_lab-confirmed,1
 "Daviess, Indiana",18027,county,2026-11-12,case_local,1
 "Daviess, Indiana",18027,county,2026-11-17,case_lab-confirmed,3
 "Daviess, Indiana",18027,county,2026-11-17,case_local,3
+"Daviess, Indiana",18027,county,2026-12-07,case_lab-confirmed,2
+"Daviess, Indiana",18027,county,2026-12-07,case_local,2
 "Davis, Utah",49011,county,2025-12-02,case_lab-confirmed,1
 "Davis, Utah",49011,county,2025-12-02,case_local,1
 "Davis, Utah",49011,county,2025-12-09,case_lab-confirmed,1
@@ -1157,12 +1221,14 @@ location_name,location_id,location_type,date,outcome_type,value
 "DeKalb, Indiana",18033,county,2026-11-25,case_local,3
 "DeKalb, Indiana",18033,county,2026-12-04,case_lab-confirmed,1
 "DeKalb, Indiana",18033,county,2026-12-04,case_local,1
+"DeKalb, Indiana",18033,county,2026-12-09,case_lab-confirmed,1
+"DeKalb, Indiana",18033,county,2026-12-09,case_local,1
 "Defiance, Ohio",39039,county,2025-04-13,case_imported,1
 "Defiance, Ohio",39039,county,2025-04-13,case_lab-confirmed,1
 "Defiance, Ohio",39039,county,2026-12-02,case_lab-confirmed,1
 "Defiance, Ohio",39039,county,2026-12-02,case_local,1
-"Delaware, Indiana",18035,county,2026-12-04,case_lab-confirmed,1
-"Delaware, Indiana",18035,county,2026-12-04,case_local,1
+"Defiance, Ohio",39039,county,2026-12-10,case_lab-confirmed,1
+"Defiance, Ohio",39039,county,2026-12-10,case_local,1
 "Delta, Colorado",8029,county,2026-05-30,case_lab-confirmed,1
 "Delta, Colorado",8029,county,2026-05-30,case_local,1
 "Delta, Michigan",26041,county,2026-10-22,case_lab-confirmed,3
@@ -1190,6 +1256,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Dickinson, Kansas",20041,county,2026-11-25,case_local,1
 "Dickinson, Kansas",20041,county,2026-12-02,case_lab-confirmed,5
 "Dickinson, Kansas",20041,county,2026-12-02,case_local,5
+"Dickinson, Kansas",20041,county,2026-12-10,case_lab-confirmed,4
+"Dickinson, Kansas",20041,county,2026-12-10,case_local,4
 "Dona Ana, New Mexico",35013,county,2025-04-15,case_lab-confirmed,1
 "Dona Ana, New Mexico",35013,county,2025-04-15,case_local,1
 "Dona Ana, New Mexico",35013,county,2025-05-02,case_lab-confirmed,1
@@ -1254,6 +1322,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Eau Claire, Wisconsin",55035,county,2026-11-24,case_local,2
 "Eau Claire, Wisconsin",55035,county,2026-12-01,case_lab-confirmed,4
 "Eau Claire, Wisconsin",55035,county,2026-12-01,case_local,4
+"Eau Claire, Wisconsin",55035,county,2026-12-08,case_lab-confirmed,7
+"Eau Claire, Wisconsin",55035,county,2026-12-08,case_local,7
+"Eau Claire, Wisconsin",55035,county,2026-12-11,case_lab-confirmed,6
+"Eau Claire, Wisconsin",55035,county,2026-12-11,case_local,6
 "Ector, Texas",48135,county,2025-02-21,case_lab-confirmed,1
 "Ector, Texas",48135,county,2025-02-21,case_local,1
 "Ector, Texas",48135,county,2025-02-25,case_lab-confirmed,1
@@ -1349,6 +1421,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Elkhart, Indiana",18039,county,2026-11-17,case_local,3
 "Elkhart, Indiana",18039,county,2026-11-24,case_lab-confirmed,2
 "Elkhart, Indiana",18039,county,2026-11-24,case_local,2
+"Elkhart, Indiana",18039,county,2026-12-11,case_lab-confirmed,2
+"Elkhart, Indiana",18039,county,2026-12-11,case_local,2
 "Erath, Texas",48143,county,2025-03-20,case_lab-confirmed,1
 "Erath, Texas",48143,county,2025-03-20,case_local,1
 "Erie, New York",36029,county,2026-06-04,case_imported,1
@@ -1393,6 +1467,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Fayette, Indiana",18041,county,2026-11-24,case_local,2
 "Fayette, Indiana",18041,county,2026-11-30,case_lab-confirmed,1
 "Fayette, Indiana",18041,county,2026-11-30,case_local,1
+"Fayette, Indiana",18041,county,2026-12-07,case_lab-confirmed,1
+"Fayette, Indiana",18041,county,2026-12-07,case_local,1
+"Fayette, Indiana",18041,county,2026-12-11,case_lab-confirmed,1
+"Fayette, Indiana",18041,county,2026-12-11,case_local,1
 "Fayette, Kentucky",21067,county,2025-06-30,case_lab-confirmed,1
 "Fayette, Kentucky",21067,county,2025-06-30,case_local,1
 "Fayette, Kentucky",21067,county,2025-07-07,case_lab-confirmed,4
@@ -1611,6 +1689,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Gallia, Ohio",39053,county,2026-11-24,case_local,4
 "Gallia, Ohio",39053,county,2026-12-02,case_lab-confirmed,20
 "Gallia, Ohio",39053,county,2026-12-02,case_local,20
+"Gallia, Ohio",39053,county,2026-12-10,case_lab-confirmed,11
+"Gallia, Ohio",39053,county,2026-12-10,case_local,11
 "Garza, Texas",48169,county,2025-03-20,case_lab-confirmed,1
 "Garza, Texas",48169,county,2025-03-20,case_local,1
 "Garza, Texas",48169,county,2025-04-02,case_lab-confirmed,1
@@ -1653,6 +1733,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Geauga, Ohio",39055,county,2026-11-24,case_local,4
 "Geauga, Ohio",39055,county,2026-12-02,case_lab-confirmed,4
 "Geauga, Ohio",39055,county,2026-12-02,case_local,4
+"Geauga, Ohio",39055,county,2026-12-10,case_lab-confirmed,4
+"Geauga, Ohio",39055,county,2026-12-10,case_local,4
 "Golden Valley, Montana",30037,county,2026-12-04,case_lab-confirmed,3
 "Golden Valley, Montana",30037,county,2026-12-04,case_local,3
 "Grand Forks, North Dakota",38035,county,2025-05-16,case_imported,1
@@ -1726,6 +1808,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Grant, Wisconsin",55043,county,2026-12-01,case_local,2
 "Grant, Wisconsin",55043,county,2026-12-04,case_lab-confirmed,15
 "Grant, Wisconsin",55043,county,2026-12-04,case_local,15
+"Grant, Wisconsin",55043,county,2026-12-08,case_lab-confirmed,3
+"Grant, Wisconsin",55043,county,2026-12-08,case_local,3
+"Grant, Wisconsin",55043,county,2026-12-11,case_lab-confirmed,249
+"Grant, Wisconsin",55043,county,2026-12-11,case_local,249
 "Gray, Kansas",20069,county,2025-04-30,case_lab-confirmed,15
 "Gray, Kansas",20069,county,2025-04-30,case_local,15
 "Gray, Kansas",20069,county,2025-05-14,case_lab-confirmed,6
@@ -1752,6 +1838,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Green Lake, Wisconsin",55047,county,2026-12-01,case_local,35
 "Green Lake, Wisconsin",55047,county,2026-12-04,case_lab-confirmed,6
 "Green Lake, Wisconsin",55047,county,2026-12-04,case_local,6
+"Green Lake, Wisconsin",55047,county,2026-12-08,case_lab-confirmed,4
+"Green Lake, Wisconsin",55047,county,2026-12-08,case_local,4
+"Green Lake, Wisconsin",55047,county,2026-12-11,case_lab-confirmed,2
+"Green Lake, Wisconsin",55047,county,2026-12-11,case_local,2
 "Greene, Missouri",29077,county,2026-10-16,case_lab-confirmed,3
 "Greene, Missouri",29077,county,2026-10-16,case_local,3
 "Greenville, South Carolina",45045,county,2026-03-19,case_lab-confirmed,8
@@ -1806,8 +1896,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "HHS District 6, Iowa",19,county,2026-11-12,case_local,1
 "HHS District 6, Iowa",19,county,2026-11-19,case_lab-confirmed,3
 "HHS District 6, Iowa",19,county,2026-11-19,case_local,3
-"HHS District 6, Iowa",19,county,2026-12-03,case_lab-confirmed,19
-"HHS District 6, Iowa",19,county,2026-12-03,case_local,19
+"HHS District 6, Iowa",19,county,2026-12-10,case_lab-confirmed,18
+"HHS District 6, Iowa",19,county,2026-12-10,case_local,18
 "HHS District 7, Iowa",19,county,2026-10-29,case_lab-confirmed,1
 "HHS District 7, Iowa",19,county,2026-10-29,case_local,1
 "HHS District 7, Iowa",19,county,2026-11-19,case_lab-confirmed,1
@@ -1904,6 +1994,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Henry, Indiana",18065,county,2026-11-25,case_local,1
 "Herkimer, New York",36043,county,2026-09-26,case_lab-confirmed,1
 "Herkimer, New York",36043,county,2026-09-26,case_local,1
+"Herkimer, New York",36043,county,2026-12-05,case_lab-confirmed,1
+"Herkimer, New York",36043,county,2026-12-05,case_local,1
 "Hidalgo, New Mexico",35023,county,2026-02-24,case_lab-confirmed,2
 "Hidalgo, New Mexico",35023,county,2026-02-24,case_local,2
 "Hill, Montana",30041,county,2025-05-22,case_lab-confirmed,1
@@ -1929,6 +2021,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Hillsdale, Michigan",26059,county,2026-11-19,case_local,2
 "Hillsdale, Michigan",26059,county,2026-12-03,case_lab-confirmed,1
 "Hillsdale, Michigan",26059,county,2026-12-03,case_local,1
+"Hillsdale, Michigan",26059,county,2026-12-10,case_lab-confirmed,1
+"Hillsdale, Michigan",26059,county,2026-12-10,case_local,1
 "Hockley, Texas",48219,county,2025-03-20,case_lab-confirmed,1
 "Hockley, Texas",48219,county,2025-03-20,case_local,1
 "Hockley, Texas",48219,county,2025-03-31,case_lab-confirmed,1
@@ -2043,6 +2137,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Indiana, Pennsylvania",42063,county,2026-12-02,case_local,3
 "Indiana, Pennsylvania",42063,county,2026-12-04,case_lab-confirmed,1
 "Indiana, Pennsylvania",42063,county,2026-12-04,case_local,1
+"Indiana, Pennsylvania",42063,county,2026-12-11,case_lab-confirmed,4
+"Indiana, Pennsylvania",42063,county,2026-12-11,case_local,4
 "Ingham, Michigan",26065,county,2025-04-15,case_imported,1
 "Ingham, Michigan",26065,county,2025-04-15,case_lab-confirmed,1
 "Ingham, Michigan",26065,county,2025-04-15,case_vaccinated,1
@@ -2062,6 +2158,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Iowa, Wisconsin",55049,county,2026-11-06,case_local,26
 "Iowa, Wisconsin",55049,county,2026-12-04,case_lab-confirmed,1
 "Iowa, Wisconsin",55049,county,2026-12-04,case_local,1
+"Iowa, Wisconsin",55049,county,2026-12-08,case_lab-confirmed,2
+"Iowa, Wisconsin",55049,county,2026-12-08,case_local,2
 "Jackson, Missouri",29095,county,2026-03-03,case_lab-confirmed,1
 "Jackson, Missouri",29095,county,2026-03-03,case_local,1
 "Jackson, Missouri",29095,county,2026-03-03,case_unvaccinated,1
@@ -2081,6 +2179,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Jackson, Wisconsin",55053,county,2026-12-01,case_local,45
 "Jackson, Wisconsin",55053,county,2026-12-04,case_lab-confirmed,56
 "Jackson, Wisconsin",55053,county,2026-12-04,case_local,56
+"Jackson, Wisconsin",55053,county,2026-12-08,case_lab-confirmed,12
+"Jackson, Wisconsin",55053,county,2026-12-08,case_local,12
+"Jackson, Wisconsin",55053,county,2026-12-11,case_lab-confirmed,2
+"Jackson, Wisconsin",55053,county,2026-12-11,case_local,2
 "Jasper, Georgia",13159,county,2026-09-30,case_imported,1
 "Jasper, Georgia",13159,county,2026-09-30,case_lab-confirmed,5
 "Jasper, Georgia",13159,county,2026-09-30,case_local,4
@@ -2097,6 +2199,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Jay, Indiana",18075,county,2026-11-25,case_local,1
 "Jay, Indiana",18075,county,2026-12-04,case_lab-confirmed,1
 "Jay, Indiana",18075,county,2026-12-04,case_local,1
+"Jay, Indiana",18075,county,2026-12-07,case_lab-confirmed,2
+"Jay, Indiana",18075,county,2026-12-07,case_local,2
 "Jefferson, Colorado",8059,county,2026-10-15,case_lab-confirmed,1
 "Jefferson, Colorado",8059,county,2026-10-15,case_local,1
 "Jefferson, Indiana",18077,county,2026-11-30,case_lab-confirmed,3
@@ -2107,6 +2211,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Jefferson, Kentucky",21111,county,2025-07-28,case_local,1
 "Jefferson, New York",36045,county,2026-10-17,case_lab-confirmed,1
 "Jefferson, New York",36045,county,2026-10-17,case_local,1
+"Jefferson, New York",36045,county,2026-12-05,case_lab-confirmed,1
+"Jefferson, New York",36045,county,2026-12-05,case_local,1
 "Jefferson, Pennsylvania",42065,county,2026-08-07,case_lab-confirmed,3
 "Jefferson, Pennsylvania",42065,county,2026-08-07,case_local,3
 "Jefferson, Pennsylvania",42065,county,2026-08-14,case_lab-confirmed,1
@@ -2147,6 +2253,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Jefferson, Pennsylvania",42065,county,2026-11-30,case_local,1
 "Jefferson, Pennsylvania",42065,county,2026-12-04,case_lab-confirmed,7
 "Jefferson, Pennsylvania",42065,county,2026-12-04,case_local,7
+"Jefferson, Pennsylvania",42065,county,2026-12-09,case_lab-confirmed,1
+"Jefferson, Pennsylvania",42065,county,2026-12-09,case_local,1
 "Jefferson, Wisconsin",55055,county,2026-12-01,case_lab-confirmed,1
 "Jefferson, Wisconsin",55055,county,2026-12-01,case_local,1
 "Jennings, Indiana",18079,county,2026-10-30,case_lab-confirmed,1
@@ -2169,6 +2277,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Juniata, Pennsylvania",42067,county,2026-10-16,case_local,11
 "Juniata, Pennsylvania",42067,county,2026-12-02,case_lab-confirmed,6
 "Juniata, Pennsylvania",42067,county,2026-12-02,case_local,6
+"Juniata, Pennsylvania",42067,county,2026-12-11,case_lab-confirmed,19
+"Juniata, Pennsylvania",42067,county,2026-12-11,case_local,19
 "Kanabec, Minnesota",27065,county,2026-11-19,case_lab-confirmed,1
 "Kanabec, Minnesota",27065,county,2026-11-19,case_local,1
 "Kanabec, Minnesota",27065,county,2026-12-03,case_lab-confirmed,1
@@ -2245,6 +2355,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Kittitas, Washington",53037,county,2026-04-14,case_local,1
 "Kittitas, Washington",53037,county,2026-04-29,case_lab-confirmed,2
 "Kittitas, Washington",53037,county,2026-04-29,case_local,2
+"Kittson, Minnesota",27069,county,2026-12-10,case_lab-confirmed,1
+"Kittson, Minnesota",27069,county,2026-12-10,case_local,1
 "Knox, Ohio",39083,county,2025-03-31,case_lab-confirmed,6
 "Knox, Ohio",39083,county,2025-03-31,case_local,6
 "Knox, Ohio",39083,county,2025-04-02,case_lab-confirmed,1
@@ -2294,6 +2406,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "LaGrange, Indiana",18087,county,2026-12-02,case_local,22
 "LaGrange, Indiana",18087,county,2026-12-04,case_lab-confirmed,5
 "LaGrange, Indiana",18087,county,2026-12-04,case_local,5
+"LaGrange, Indiana",18087,county,2026-12-07,case_lab-confirmed,5
+"LaGrange, Indiana",18087,county,2026-12-07,case_local,5
+"LaGrange, Indiana",18087,county,2026-12-11,case_lab-confirmed,10
+"LaGrange, Indiana",18087,county,2026-12-11,case_local,10
 "Lafayette, Wisconsin",55065,county,2026-08-13,case_lab-confirmed,1
 "Lafayette, Wisconsin",55065,county,2026-08-13,case_local,1
 "Lafayette, Wisconsin",55065,county,2026-08-20,case_lab-confirmed,9
@@ -2323,6 +2439,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Lafayette, Wisconsin",55065,county,2026-12-01,case_local,1
 "Lafayette, Wisconsin",55065,county,2026-12-04,case_lab-confirmed,38
 "Lafayette, Wisconsin",55065,county,2026-12-04,case_local,38
+"Lafayette, Wisconsin",55065,county,2026-12-08,case_lab-confirmed,100
+"Lafayette, Wisconsin",55065,county,2026-12-08,case_local,100
+"Lafayette, Wisconsin",55065,county,2026-12-11,case_lab-confirmed,182
+"Lafayette, Wisconsin",55065,county,2026-12-11,case_local,182
 "Lake, Colorado",8065,county,2026-04-22,case_lab-confirmed,1
 "Lake, Colorado",8065,county,2026-04-22,case_local,1
 "Lake, Colorado",8065,county,2026-04-22,case_unvaccinated,1
@@ -2437,8 +2557,12 @@ location_name,location_id,location_type,date,outcome_type,value
 "Lancaster, Pennsylvania",42071,county,2026-12-02,case_local,36
 "Lancaster, Pennsylvania",42071,county,2026-12-04,case_lab-confirmed,17
 "Lancaster, Pennsylvania",42071,county,2026-12-04,case_local,17
+"Lancaster, Pennsylvania",42071,county,2026-12-11,case_lab-confirmed,42
+"Lancaster, Pennsylvania",42071,county,2026-12-11,case_local,42
 "Langlade, Wisconsin",55067,county,2026-12-04,case_lab-confirmed,1
 "Langlade, Wisconsin",55067,county,2026-12-04,case_local,1
+"Langlade, Wisconsin",55067,county,2026-12-11,case_lab-confirmed,10
+"Langlade, Wisconsin",55067,county,2026-12-11,case_local,10
 "Larimer, Colorado",8069,county,2026-07-03,case_lab-confirmed,1
 "Larimer, Colorado",8069,county,2026-07-03,case_local,1
 "Laurel, Kentucky",21125,county,2026-10-09,case_lab-confirmed,7
@@ -2488,6 +2612,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Lebanon, Pennsylvania",42075,county,2026-10-28,case_local,1
 "Lebanon, Pennsylvania",42075,county,2026-11-20,case_lab-confirmed,1
 "Lebanon, Pennsylvania",42075,county,2026-11-20,case_local,1
+"Lebanon, Pennsylvania",42075,county,2026-12-09,case_lab-confirmed,1
+"Lebanon, Pennsylvania",42075,county,2026-12-09,case_local,1
 "Lee, Florida",12071,county,2026-01-30,case_lab-confirmed,1
 "Lee, Florida",12071,county,2026-01-30,case_local,1
 "Lee, Florida",12071,county,2026-02-21,case_lab-confirmed,1
@@ -2510,6 +2636,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Lewis and Clark, Montana",30049,county,2026-03-22,case_local,2
 "Lewis, Kentucky",21135,county,2026-09-18,case_lab-confirmed,2
 "Lewis, Kentucky",21135,county,2026-09-18,case_local,2
+"Lewis, Missouri",29111,county,2026-12-10,case_lab-confirmed,6
+"Lewis, Missouri",29111,county,2026-12-10,case_local,6
 "Lewis, New York",36049,county,2026-10-06,case_lab-confirmed,2
 "Lewis, New York",36049,county,2026-10-06,case_local,2
 "Lewis, New York",36049,county,2026-10-10,case_lab-confirmed,11
@@ -2530,6 +2658,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Linn, Oregon",41043,county,2026-01-12,case_lab-confirmed,2
 "Linn, Oregon",41043,county,2026-01-12,case_local,2
 "Linn, Oregon",41043,county,2026-01-12,case_unvaccinated,2
+"Logan, Kentucky",21141,county,2026-12-07,case_lab-confirmed,5
+"Logan, Kentucky",21141,county,2026-12-07,case_local,5
+"Logan, Kentucky",21141,county,2026-12-10,case_lab-confirmed,23
+"Logan, Kentucky",21141,county,2026-12-10,case_local,23
 "Los Angeles, California",6037,county,2025-03-11,case_imported,1
 "Los Angeles, California",6037,county,2025-03-11,case_lab-confirmed,1
 "Los Angeles, California",6037,county,2025-04-25,case_imported,1
@@ -2618,6 +2750,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Lycoming, Pennsylvania",42081,county,2026-11-20,case_local,5
 "Lycoming, Pennsylvania",42081,county,2026-11-25,case_lab-confirmed,3
 "Lycoming, Pennsylvania",42081,county,2026-11-25,case_local,3
+"Lycoming, Pennsylvania",42081,county,2026-12-07,case_lab-confirmed,1
+"Lycoming, Pennsylvania",42081,county,2026-12-07,case_local,1
 "Lynn, Texas",48305,county,2025-02-14,case_lab-confirmed,1
 "Lynn, Texas",48305,county,2025-02-14,case_local,1
 "Lynn, Texas",48305,county,2025-02-28,case_lab-confirmed,1
@@ -2638,12 +2772,16 @@ location_name,location_id,location_type,date,outcome_type,value
 "Macon, Georgia",13193,county,2026-10-27,case_unvaccinated,3
 "Macon, Georgia",13193,county,2026-11-10,case_lab-confirmed,3
 "Macon, Georgia",13193,county,2026-11-10,case_local,3
+"Macon, Missouri",29121,county,2026-12-10,case_lab-confirmed,3
+"Macon, Missouri",29121,county,2026-12-10,case_local,3
 "Madison, Idaho",16065,county,2025-12-31,case_lab-confirmed,1
 "Madison, Idaho",16065,county,2025-12-31,case_local,1
 "Madison, Idaho",16065,county,2026-01-11,case_lab-confirmed,2
 "Madison, Idaho",16065,county,2026-01-11,case_local,2
 "Madison, Illinois",17119,county,2026-09-24,case_lab-confirmed,3
 "Madison, Illinois",17119,county,2026-09-24,case_local,3
+"Madison, Indiana",18095,county,2026-12-07,case_lab-confirmed,1
+"Madison, Indiana",18095,county,2026-12-07,case_local,1
 "Madison, New York",36053,county,2026-09-19,case_lab-confirmed,1
 "Madison, New York",36053,county,2026-09-19,case_local,1
 "Madison, New York",36053,county,2026-10-06,case_lab-confirmed,2
@@ -2670,6 +2808,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Marathon, Wisconsin",55073,county,2026-12-01,case_local,1
 "Marathon, Wisconsin",55073,county,2026-12-04,case_lab-confirmed,1
 "Marathon, Wisconsin",55073,county,2026-12-04,case_local,1
+"Marathon, Wisconsin",55073,county,2026-12-11,case_lab-confirmed,3
+"Marathon, Wisconsin",55073,county,2026-12-11,case_local,3
 "Maricopa, Arizona",4013,county,2026-01-20,case_lab-confirmed,1
 "Maricopa, Arizona",4013,county,2026-01-20,case_local,1
 "Maricopa, Arizona",4013,county,2026-02-03,case_lab-confirmed,2
@@ -2720,6 +2860,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Marquette, Wisconsin",55077,county,2026-12-01,case_local,19
 "Marquette, Wisconsin",55077,county,2026-12-04,case_lab-confirmed,9
 "Marquette, Wisconsin",55077,county,2026-12-04,case_local,9
+"Marquette, Wisconsin",55077,county,2026-12-11,case_lab-confirmed,5
+"Marquette, Wisconsin",55077,county,2026-12-11,case_local,5
 "Martin, Texas",48317,county,2025-02-25,case_lab-confirmed,3
 "Martin, Texas",48317,county,2025-02-25,case_local,3
 "McKean, Pennsylvania",42083,county,2026-09-04,case_lab-confirmed,3
@@ -2752,6 +2894,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Mecklenburg, North Carolina",37119,county,2026-01-23,case_local,2
 "Mecklenburg, North Carolina",37119,county,2026-01-30,case_lab-confirmed,1
 "Mecklenburg, North Carolina",37119,county,2026-01-30,case_local,1
+"Mecosta, Michigan",26107,county,2026-12-10,case_lab-confirmed,3
+"Mecosta, Michigan",26107,county,2026-12-10,case_local,3
 "Medina, Ohio",39103,county,2026-10-13,case_lab-confirmed,15
 "Medina, Ohio",39103,county,2026-10-13,case_local,15
 "Medina, Ohio",39103,county,2026-10-20,case_lab-confirmed,3
@@ -2764,6 +2908,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Medina, Ohio",39103,county,2026-11-24,case_local,12
 "Medina, Ohio",39103,county,2026-12-02,case_lab-confirmed,13
 "Medina, Ohio",39103,county,2026-12-02,case_local,13
+"Medina, Ohio",39103,county,2026-12-10,case_lab-confirmed,1
+"Medina, Ohio",39103,county,2026-12-10,case_local,1
 "Meigs, Ohio",39105,county,2026-08-21,case_lab-confirmed,4
 "Meigs, Ohio",39105,county,2026-08-21,case_local,4
 "Memphis-Shelby County Region, Tennessee",,county,2026-07-05,case_lab-confirmed,1
@@ -2774,6 +2920,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Mercer, Ohio",39107,county,2026-11-24,case_local,4
 "Mercer, Ohio",39107,county,2026-12-02,case_lab-confirmed,2
 "Mercer, Ohio",39107,county,2026-12-02,case_local,2
+"Mercer, Ohio",39107,county,2026-12-10,case_lab-confirmed,1
+"Mercer, Ohio",39107,county,2026-12-10,case_local,1
 "Mercer, Pennsylvania",42085,county,2026-08-21,case_lab-confirmed,1
 "Mercer, Pennsylvania",42085,county,2026-08-21,case_local,1
 "Mercer, Pennsylvania",42085,county,2026-08-28,case_lab-confirmed,2
@@ -2796,6 +2944,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Mercer, Pennsylvania",42085,county,2026-11-13,case_local,1
 "Mercer, Pennsylvania",42085,county,2026-11-20,case_lab-confirmed,2
 "Mercer, Pennsylvania",42085,county,2026-11-20,case_local,2
+"Mercer, Pennsylvania",42085,county,2026-12-09,case_lab-confirmed,2
+"Mercer, Pennsylvania",42085,county,2026-12-09,case_local,2
 "Mesa, Colorado",8077,county,2025-08-15,case_lab-confirmed,1
 "Mesa, Colorado",8077,county,2025-08-15,case_local,1
 "Mesa, Colorado",8077,county,2025-08-15,case_unvaccinated,1
@@ -2867,8 +3017,12 @@ location_name,location_id,location_type,date,outcome_type,value
 "Mifflin, Pennsylvania",42087,county,2026-11-25,case_local,4
 "Mifflin, Pennsylvania",42087,county,2026-12-02,case_lab-confirmed,3
 "Mifflin, Pennsylvania",42087,county,2026-12-02,case_local,3
+"Mifflin, Pennsylvania",42087,county,2026-12-09,case_lab-confirmed,4
+"Mifflin, Pennsylvania",42087,county,2026-12-09,case_local,4
 "Mille Lacs, Minnesota",27095,county,2026-12-03,case_lab-confirmed,1
 "Mille Lacs, Minnesota",27095,county,2026-12-03,case_local,1
+"Mille Lacs, Minnesota",27095,county,2026-12-10,case_lab-confirmed,1
+"Mille Lacs, Minnesota",27095,county,2026-12-10,case_local,1
 "Missaukee, Michigan",26113,county,2026-08-13,case_lab-confirmed,1
 "Missaukee, Michigan",26113,county,2026-08-13,case_local,1
 "Mohave, Arizona",4015,county,2025-08-12,case_lab-confirmed,1
@@ -2970,6 +3124,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Monroe, Wisconsin",55081,county,2026-12-01,case_local,30
 "Monroe, Wisconsin",55081,county,2026-12-04,case_lab-confirmed,40
 "Monroe, Wisconsin",55081,county,2026-12-04,case_local,40
+"Monroe, Wisconsin",55081,county,2026-12-11,case_lab-confirmed,185
+"Monroe, Wisconsin",55081,county,2026-12-11,case_local,185
 "Montcalm, Michigan",26117,county,2025-04-10,case_imported,1
 "Montcalm, Michigan",26117,county,2025-04-10,case_lab-confirmed,1
 "Montcalm, Michigan",26117,county,2025-04-17,case_lab-confirmed,2
@@ -3018,6 +3174,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Morgan, Ohio",39115,county,2026-09-15,case_local,2
 "Morrison, Minnesota",27097,county,2026-12-03,case_lab-confirmed,1
 "Morrison, Minnesota",27097,county,2026-12-03,case_local,1
+"Morrison, Minnesota",27097,county,2026-12-10,case_lab-confirmed,3
+"Morrison, Minnesota",27097,county,2026-12-10,case_local,3
 "Morrow, Ohio",39117,county,2026-09-22,case_lab-confirmed,8
 "Morrow, Ohio",39117,county,2026-09-22,case_local,8
 "Morrow, Ohio",39117,county,2026-09-29,case_lab-confirmed,1
@@ -3153,6 +3311,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Northumberland, Pennsylvania",42097,county,2026-11-06,case_local,1
 "Northumberland, Pennsylvania",42097,county,2026-11-20,case_lab-confirmed,1
 "Northumberland, Pennsylvania",42097,county,2026-11-20,case_local,1
+"Northumberland, Pennsylvania",42097,county,2026-12-11,case_lab-confirmed,1
+"Northumberland, Pennsylvania",42097,county,2026-12-11,case_local,1
 "Northwest Region, Virginia",0,county,2025-04-15,case_imported,1
 "Northwest Region, Virginia",0,county,2025-04-15,case_lab-confirmed,1
 "Northwest Region, Virginia",0,county,2025-05-23,case_lab-confirmed,1
@@ -3259,6 +3419,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Osage, Kansas",20139,county,2026-11-18,case_local,6
 "Osage, Kansas",20139,county,2026-11-25,case_lab-confirmed,4
 "Osage, Kansas",20139,county,2026-11-25,case_local,4
+"Osage, Kansas",20139,county,2026-12-10,case_lab-confirmed,6
+"Osage, Kansas",20139,county,2026-12-10,case_local,6
 "Osceola, Florida",12097,county,2026-03-14,case_imported,1
 "Osceola, Florida",12097,county,2026-03-14,case_lab-confirmed,1
 "Osceola, Michigan",26133,county,2025-07-24,case_lab-confirmed,2
@@ -3313,6 +3475,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Palm Beach, Florida",12099,county,2026-05-02,case_local,1
 "Palm Beach, Florida",12099,county,2026-05-09,case_lab-confirmed,1
 "Palm Beach, Florida",12099,county,2026-05-09,case_local,1
+"Palm Beach, Florida",12099,county,2026-11-28,case_lab-confirmed,1
+"Palm Beach, Florida",12099,county,2026-11-28,case_local,1
 "Park, Wyoming",56029,county,2025-12-19,case_imported,1
 "Park, Wyoming",56029,county,2025-12-19,case_lab-confirmed,1
 "Park, Wyoming",56029,county,2025-12-19,case_vaccinated,1
@@ -3338,6 +3502,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Parke, Indiana",18121,county,2026-12-02,case_local,12
 "Parke, Indiana",18121,county,2026-12-04,case_lab-confirmed,2
 "Parke, Indiana",18121,county,2026-12-04,case_local,2
+"Parke, Indiana",18121,county,2026-12-11,case_lab-confirmed,14
+"Parke, Indiana",18121,county,2026-12-11,case_local,14
 "Parmer, Texas",48369,county,2025-04-18,case_lab-confirmed,4
 "Parmer, Texas",48369,county,2025-04-18,case_local,4
 "Parmer, Texas",48369,county,2025-05-06,case_lab-confirmed,1
@@ -3395,6 +3561,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Pepin, Wisconsin",55091,county,2026-12-01,case_local,4
 "Pepin, Wisconsin",55091,county,2026-12-04,case_lab-confirmed,1
 "Pepin, Wisconsin",55091,county,2026-12-04,case_local,1
+"Pepin, Wisconsin",55091,county,2026-12-11,case_lab-confirmed,11
+"Pepin, Wisconsin",55091,county,2026-12-11,case_local,11
 "Perry, Pennsylvania",42099,county,2026-07-31,case_lab-confirmed,1
 "Perry, Pennsylvania",42099,county,2026-07-31,case_local,1
 "Perry, Pennsylvania",42099,county,2026-08-07,case_lab-confirmed,3
@@ -3425,6 +3593,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Pike, Ohio",39131,county,2026-11-18,case_local,2
 "Pike, Ohio",39131,county,2026-11-24,case_lab-confirmed,1
 "Pike, Ohio",39131,county,2026-11-24,case_local,1
+"Pike, Ohio",39131,county,2026-12-10,case_lab-confirmed,1
+"Pike, Ohio",39131,county,2026-12-10,case_local,1
 "Pima, Arizona",4019,county,2025-12-31,case_lab-confirmed,1
 "Pima, Arizona",4019,county,2025-12-31,case_local,1
 "Pima, Arizona",4019,county,2026-01-20,case_lab-confirmed,1
@@ -3489,6 +3659,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Portage, Ohio",39133,county,2026-09-08,case_local,1
 "Portage, Wisconsin",55097,county,2026-12-01,case_lab-confirmed,2
 "Portage, Wisconsin",55097,county,2026-12-01,case_local,2
+"Portage, Wisconsin",55097,county,2026-12-11,case_lab-confirmed,1
+"Portage, Wisconsin",55097,county,2026-12-11,case_local,1
 "Porter, Indiana",18127,county,2026-11-25,case_lab-confirmed,1
 "Porter, Indiana",18127,county,2026-11-25,case_local,1
 "Potter, Pennsylvania",42105,county,2026-08-28,case_lab-confirmed,4
@@ -3503,6 +3675,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Price, Wisconsin",55099,county,2026-11-24,case_local,21
 "Price, Wisconsin",55099,county,2026-12-01,case_lab-confirmed,6
 "Price, Wisconsin",55099,county,2026-12-01,case_local,6
+"Price, Wisconsin",55099,county,2026-12-11,case_lab-confirmed,4
+"Price, Wisconsin",55099,county,2026-12-11,case_local,4
 "Prince George's, Maryland",24033,county,2025-03-10,case_imported,2
 "Prince George's, Maryland",24033,county,2025-03-10,case_lab-confirmed,2
 "Prince George's, Maryland",24033,county,2026-06-20,case_imported,1
@@ -3523,12 +3697,16 @@ location_name,location_id,location_type,date,outcome_type,value
 "Putnam, Indiana",18133,county,2026-11-06,case_local,2
 "Putnam, New York",36079,county,2025-06-03,case_lab-confirmed,1
 "Putnam, New York",36079,county,2025-06-03,case_local,1
+"Putnam, Ohio",39137,county,2026-12-10,case_lab-confirmed,1
+"Putnam, Ohio",39137,county,2026-12-10,case_local,1
 "Rains, Texas",48379,county,2025-09-04,case_imported,1
 "Rains, Texas",48379,county,2025-09-04,case_lab-confirmed,1
 "Ramsey, Minnesota",27123,county,2026-11-19,case_lab-confirmed,1
 "Ramsey, Minnesota",27123,county,2026-11-19,case_local,1
 "Ramsey, Minnesota",27123,county,2026-12-03,case_lab-confirmed,1
 "Ramsey, Minnesota",27123,county,2026-12-03,case_local,1
+"Ramsey, Minnesota",27123,county,2026-12-10,case_lab-confirmed,2
+"Ramsey, Minnesota",27123,county,2026-12-10,case_local,2
 "Randall, Texas",48381,county,2025-04-08,case_lab-confirmed,1
 "Randall, Texas",48381,county,2025-04-08,case_local,1
 "Randall, Texas",48381,county,2025-05-20,case_lab-confirmed,1
@@ -3572,6 +3750,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Richland, Wisconsin",55103,county,2026-10-20,case_local,1
 "Ripley, Indiana",18137,county,2026-11-06,case_lab-confirmed,1
 "Ripley, Indiana",18137,county,2026-11-06,case_local,1
+"Ripley, Indiana",18137,county,2026-12-09,case_lab-confirmed,2
+"Ripley, Indiana",18137,county,2026-12-09,case_local,2
 "Riverside, California",6065,county,2025-04-03,case_imported,1
 "Riverside, California",6065,county,2025-04-03,case_lab-confirmed,1
 "Riverside, California",6065,county,2026-02-09,case_lab-confirmed,1
@@ -3639,6 +3819,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Saline, Arkansas",5125,county,2025-04-10,case_imported,1
 "Saline, Arkansas",5125,county,2025-04-10,case_lab-confirmed,1
 "Saline, Arkansas",5125,county,2025-04-10,case_unvaccinated,1
+"Saline, Illinois",17165,county,2026-12-10,case_lab-confirmed,1
+"Saline, Illinois",17165,county,2026-12-10,case_local,1
 "Salt Lake, Utah",49035,county,2025-11-18,case_lab-confirmed,1
 "Salt Lake, Utah",49035,county,2025-11-18,case_local,1
 "Salt Lake, Utah",49035,county,2025-11-25,case_lab-confirmed,1
@@ -3753,6 +3935,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Schuylkill, Pennsylvania",42107,county,2026-10-21,case_local,4
 "Schuylkill, Pennsylvania",42107,county,2026-11-20,case_lab-confirmed,1
 "Schuylkill, Pennsylvania",42107,county,2026-11-20,case_local,1
+"Scott, Indiana",18143,county,2026-12-09,case_lab-confirmed,1
+"Scott, Indiana",18143,county,2026-12-09,case_local,1
 "Scott, Minnesota",27139,county,2026-10-22,case_lab-confirmed,1
 "Scott, Minnesota",27139,county,2026-10-22,case_local,1
 "Scott, Minnesota",27139,county,2026-11-12,case_lab-confirmed,1
@@ -3779,6 +3963,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Seneca, New York",36099,county,2026-11-21,case_local,32
 "Seneca, New York",36099,county,2026-12-01,case_lab-confirmed,32
 "Seneca, New York",36099,county,2026-12-01,case_local,32
+"Seneca, New York",36099,county,2026-12-05,case_lab-confirmed,15
+"Seneca, New York",36099,county,2026-12-05,case_local,15
 "Shackelford, Texas",48417,county,2025-04-29,case_lab-confirmed,1
 "Shackelford, Texas",48417,county,2025-04-29,case_local,1
 "Shasta, California",6089,county,2026-01-31,case_lab-confirmed,1
@@ -3797,6 +3983,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Shawano, Wisconsin",55115,county,2026-12-01,case_local,11
 "Shawano, Wisconsin",55115,county,2026-12-04,case_lab-confirmed,3
 "Shawano, Wisconsin",55115,county,2026-12-04,case_local,3
+"Shawano, Wisconsin",55115,county,2026-12-11,case_lab-confirmed,6
+"Shawano, Wisconsin",55115,county,2026-12-11,case_local,6
 "Sheridan, Nebraska",31161,county,2025-05-28,case_imported,1
 "Sheridan, Nebraska",31161,county,2025-05-28,case_lab-confirmed,1
 "Sheridan, Nebraska",31161,county,2025-05-28,case_vaccinated,1
@@ -3852,6 +4040,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Snyder, Pennsylvania",42109,county,2026-10-28,case_local,2
 "Snyder, Pennsylvania",42109,county,2026-11-25,case_lab-confirmed,1
 "Snyder, Pennsylvania",42109,county,2026-11-25,case_local,1
+"Snyder, Pennsylvania",42109,county,2026-12-11,case_lab-confirmed,2
+"Snyder, Pennsylvania",42109,county,2026-12-11,case_local,2
 "Somerset, Maine",23025,county,2026-09-16,case_lab-confirmed,1
 "Somerset, Maine",23025,county,2026-09-16,case_local,1
 "Somerset, Maine",23025,county,2026-09-16,case_unvaccinated,1
@@ -4009,6 +4199,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Southwest Region, Virginia",,county,2026-08-27,case_local,2
 "Southwest Region, Virginia",,county,2026-11-24,case_lab-confirmed,2
 "Southwest Region, Virginia",,county,2026-11-24,case_local,2
+"Southwest Region, Virginia",,county,2026-12-08,case_lab-confirmed,1
+"Southwest Region, Virginia",,county,2026-12-08,case_local,1
 "Spartanburg, South Carolina",45083,county,2025-09-08,case_imported,1
 "Spartanburg, South Carolina",45083,county,2025-09-08,case_lab-confirmed,1
 "Spartanburg, South Carolina",45083,county,2025-09-08,case_unvaccinated,1
@@ -4093,6 +4285,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Spokane, Washington",53063,county,2026-03-27,case_local,1
 "St. Croix, Wisconsin",55109,county,2026-12-04,case_lab-confirmed,8
 "St. Croix, Wisconsin",55109,county,2026-12-04,case_local,8
+"St. Croix, Wisconsin",55109,county,2026-12-11,case_lab-confirmed,37
+"St. Croix, Wisconsin",55109,county,2026-12-11,case_local,37
 "St. Johns, Florida",12109,county,2026-01-10,case_lab-confirmed,1
 "St. Johns, Florida",12109,county,2026-01-10,case_local,1
 "St. Johns, Florida",12109,county,2026-02-07,case_lab-confirmed,1
@@ -4107,6 +4301,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "St. Joseph, Michigan",26149,county,2026-11-25,case_local,1
 "St. Joseph, Michigan",26149,county,2026-12-03,case_lab-confirmed,5
 "St. Joseph, Michigan",26149,county,2026-12-03,case_local,5
+"St. Joseph, Michigan",26149,county,2026-12-10,case_lab-confirmed,1
+"St. Joseph, Michigan",26149,county,2026-12-10,case_local,1
 "St. Lawrence, New York",36089,county,2026-10-17,case_lab-confirmed,1
 "St. Lawrence, New York",36089,county,2026-10-17,case_local,1
 "St. Lawrence, New York",36089,county,2026-11-07,case_lab-confirmed,5
@@ -4134,6 +4330,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Steuben, Indiana",18151,county,2026-11-17,case_local,1
 "Steuben, Indiana",18151,county,2026-11-25,case_lab-confirmed,1
 "Steuben, Indiana",18151,county,2026-11-25,case_local,1
+"Steuben, Indiana",18151,county,2026-12-10,case_lab-confirmed,1
+"Steuben, Indiana",18151,county,2026-12-10,case_local,1
 "Steuben, New York",36101,county,2026-08-18,case_lab-confirmed,1
 "Steuben, New York",36101,county,2026-08-18,case_local,1
 "Steuben, New York",36101,county,2026-08-18,case_unvaccinated,1
@@ -4168,6 +4366,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Steuben, New York",36101,county,2026-11-21,case_local,1
 "Steuben, New York",36101,county,2026-12-01,case_lab-confirmed,1
 "Steuben, New York",36101,county,2026-12-01,case_local,1
+"Steuben, New York",36101,county,2026-12-05,case_lab-confirmed,1
+"Steuben, New York",36101,county,2026-12-05,case_local,1
 "Stevens, Kansas",20189,county,2025-03-31,case_lab-confirmed,6
 "Stevens, Kansas",20189,county,2025-03-31,case_local,6
 "Stevens, Kansas",20189,county,2025-04-09,case_lab-confirmed,1
@@ -4203,6 +4403,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Switzerland, Indiana",18155,county,2026-12-02,case_local,1
 "Switzerland, Indiana",18155,county,2026-12-04,case_lab-confirmed,1
 "Switzerland, Indiana",18155,county,2026-12-04,case_local,1
+"Switzerland, Indiana",18155,county,2026-12-11,case_lab-confirmed,2
+"Switzerland, Indiana",18155,county,2026-12-11,case_local,2
 "Taney, Missouri",29213,county,2025-04-18,case_imported,1
 "Taney, Missouri",29213,county,2025-04-18,case_lab-confirmed,1
 "Tarrant, Texas",48439,county,2025-05-06,case_lab-confirmed,2
@@ -4213,6 +4415,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Taylor, Wisconsin",55119,county,2026-12-01,case_local,6
 "Taylor, Wisconsin",55119,county,2026-12-04,case_lab-confirmed,12
 "Taylor, Wisconsin",55119,county,2026-12-04,case_local,12
+"Taylor, Wisconsin",55119,county,2026-12-11,case_lab-confirmed,6
+"Taylor, Wisconsin",55119,county,2026-12-11,case_local,6
 "Terry, Texas",48445,county,2025-02-14,case_lab-confirmed,3
 "Terry, Texas",48445,county,2025-02-14,case_local,3
 "Terry, Texas",48445,county,2025-02-18,case_lab-confirmed,6
@@ -4255,6 +4459,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Teton, Wyoming",56039,county,2026-07-14,case_local,2
 "Texas, Missouri",29215,county,2026-12-03,case_lab-confirmed,1
 "Texas, Missouri",29215,county,2026-12-03,case_local,1
+"Texas, Missouri",29215,county,2026-12-10,case_lab-confirmed,1
+"Texas, Missouri",29215,county,2026-12-10,case_local,1
 "Tioga, New York",36107,county,2026-08-21,case_lab-confirmed,1
 "Tioga, New York",36107,county,2026-08-21,case_local,1
 "Tioga, New York",36107,county,2026-08-21,case_unvaccinated,1
@@ -4291,6 +4497,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Todd, Minnesota",27153,county,2026-11-25,case_local,24
 "Todd, Minnesota",27153,county,2026-12-03,case_lab-confirmed,10
 "Todd, Minnesota",27153,county,2026-12-03,case_local,10
+"Todd, Minnesota",27153,county,2026-12-10,case_lab-confirmed,48
+"Todd, Minnesota",27153,county,2026-12-10,case_local,48
 "Tooele, Utah",49045,county,2026-02-17,case_lab-confirmed,2
 "Tooele, Utah",49045,county,2026-02-17,case_local,2
 "Tooele, Utah",49045,county,2026-02-24,case_lab-confirmed,4
@@ -4316,6 +4524,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Travis, Texas",48453,county,2026-09-09,case_local,1
 "Trempealeau, Wisconsin",55121,county,2026-12-04,case_lab-confirmed,1
 "Trempealeau, Wisconsin",55121,county,2026-12-04,case_local,1
+"Trempealeau, Wisconsin",55121,county,2026-12-08,case_lab-confirmed,5
+"Trempealeau, Wisconsin",55121,county,2026-12-08,case_local,5
 "Tricounty, Utah",0,county,2026-03-03,case_lab-confirmed,2
 "Tricounty, Utah",0,county,2026-03-03,case_local,2
 "Tricounty, Utah",0,county,2026-03-10,case_lab-confirmed,3
@@ -4405,6 +4615,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Trumbull, Ohio",39155,county,2026-11-24,case_local,3
 "Trumbull, Ohio",39155,county,2026-12-02,case_lab-confirmed,1
 "Trumbull, Ohio",39155,county,2026-12-02,case_local,1
+"Trumbull, Ohio",39155,county,2026-12-10,case_lab-confirmed,1
+"Trumbull, Ohio",39155,county,2026-12-10,case_local,1
 "Tulare, California",6107,county,2025-07-22,case_lab-confirmed,1
 "Tulare, California",6107,county,2025-07-22,case_local,1
 "Tulare, California",6107,county,2025-07-22,case_unvaccinated,1
@@ -4458,6 +4670,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Union, Pennsylvania",42119,county,2026-11-13,case_local,1
 "Union, Pennsylvania",42119,county,2026-11-30,case_lab-confirmed,1
 "Union, Pennsylvania",42119,county,2026-11-30,case_local,1
+"Unknown County, Alabama",1,county,2026-11-24,case_lab-confirmed,1
+"Unknown County, Alabama",1,county,2026-11-24,case_local,1
+"Unknown County, Alaska",2,county,2026-12-10,case_lab-confirmed,1
+"Unknown County, Alaska",2,county,2026-12-10,case_local,1
 "Unknown County, California",6,county,2025-06-16,case_lab-confirmed,1
 "Unknown County, California",6,county,2025-06-16,case_local,1
 "Unknown County, California",6,county,2025-10-13,case_lab-confirmed,1
@@ -4466,6 +4682,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Unknown County, California",6,county,2025-12-08,case_local,1
 "Unknown County, California",6,county,2026-05-04,case_lab-confirmed,1
 "Unknown County, California",6,county,2026-05-04,case_local,1
+"Unknown County, Georgia",13,county,2026-12-07,case_lab-confirmed,1
+"Unknown County, Georgia",13,county,2026-12-07,case_local,1
 "Unknown County, Illinois",17,county,2025-10-22,case_lab-confirmed,2
 "Unknown County, Illinois",17,county,2025-10-22,case_local,2
 "Unknown County, Kansas",20,county,2025-03-31,case_lab-confirmed,9
@@ -4502,6 +4720,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Unknown County, Maryland",24,county,2026-10-29,case_local,3
 "Unknown County, Maryland",24,county,2026-11-05,case_lab-confirmed,1
 "Unknown County, Maryland",24,county,2026-11-05,case_local,1
+"Unknown County, Maryland",24,county,2026-12-03,case_lab-confirmed,2
+"Unknown County, Maryland",24,county,2026-12-03,case_local,2
+"Unknown County, Maryland",24,county,2026-12-10,case_lab-confirmed,6
+"Unknown County, Maryland",24,county,2026-12-10,case_local,6
 "Unknown County, Massachusetts",25,county,2026-02-27,case_imported,1
 "Unknown County, Massachusetts",25,county,2026-02-27,case_lab-confirmed,1
 "Unknown County, Minnesota",27,county,2025-06-11,case_lab-confirmed,1
@@ -4516,6 +4738,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Unknown County, Minnesota",27,county,2025-11-13,case_local,1
 "Unknown County, Minnesota",27,county,2025-12-05,case_lab-confirmed,2
 "Unknown County, Minnesota",27,county,2025-12-05,case_local,2
+"Unknown County, Minnesota",27,county,2026-12-10,case_lab-confirmed,1
+"Unknown County, Minnesota",27,county,2026-12-10,case_local,1
 "Unknown County, Nebraska",31,county,2025-12-31,case_lab-confirmed,1
 "Unknown County, Nebraska",31,county,2025-12-31,case_local,1
 "Unknown County, Nebraska",31,county,2026-01-08,case_lab-confirmed,2
@@ -4526,8 +4750,6 @@ location_name,location_id,location_type,date,outcome_type,value
 "Unknown County, New Jersey",34,county,2025-10-29,case_local,1
 "Unknown County, New Jersey",34,county,2026-10-06,case_lab-confirmed,1
 "Unknown County, New Jersey",34,county,2026-10-06,case_local,1
-"Unknown County, Ohio",39,county,2026-11-10,case_lab-confirmed,1
-"Unknown County, Ohio",39,county,2026-11-10,case_local,1
 "Unknown County, Oklahoma",40109,county,2025-03-25,case_lab-confirmed,7
 "Unknown County, Oklahoma",40109,county,2025-03-25,case_local,7
 "Unknown County, Oklahoma",40109,county,2025-03-25,case_unvaccinated,7
@@ -4700,6 +4922,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Van Wert, Ohio",39161,county,2026-10-20,case_local,1
 "Van Wert, Ohio",39161,county,2026-10-28,case_lab-confirmed,2
 "Van Wert, Ohio",39161,county,2026-10-28,case_local,2
+"Van Wert, Ohio",39161,county,2026-12-10,case_lab-confirmed,1
+"Van Wert, Ohio",39161,county,2026-12-10,case_local,1
 "Venango, Pennsylvania",42121,county,2026-08-21,case_lab-confirmed,1
 "Venango, Pennsylvania",42121,county,2026-08-21,case_local,1
 "Ventura, California",6111,county,2026-08-05,case_imported,1
@@ -4716,6 +4940,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Vernon, Wisconsin",55123,county,2026-12-01,case_local,14
 "Vernon, Wisconsin",55123,county,2026-12-04,case_lab-confirmed,22
 "Vernon, Wisconsin",55123,county,2026-12-04,case_local,22
+"Vernon, Wisconsin",55123,county,2026-12-08,case_lab-confirmed,9
+"Vernon, Wisconsin",55123,county,2026-12-08,case_local,9
 "Vinton, Ohio",39163,county,2026-09-29,case_lab-confirmed,1
 "Vinton, Ohio",39163,county,2026-09-29,case_local,1
 "Wabash, Indiana",18169,county,2026-11-17,case_lab-confirmed,1
@@ -4767,6 +4993,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Wasatch, Utah",49051,county,2026-05-19,case_local,1
 "Wasatch, Utah",49051,county,2026-05-26,case_lab-confirmed,1
 "Wasatch, Utah",49051,county,2026-05-26,case_local,1
+"Washburn, Wisconsin",55129,county,2026-12-11,case_lab-confirmed,1
+"Washburn, Wisconsin",55129,county,2026-12-11,case_local,1
 "Washington, District of Columbia",11001,county,2025-06-14,case_imported,1
 "Washington, District of Columbia",11001,county,2025-06-14,case_lab-confirmed,1
 "Washington, District of Columbia",11001,county,2026-06-20,case_lab-confirmed,1
@@ -4775,6 +5003,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Washington, Indiana",18175,county,2026-11-30,case_local,1
 "Washington, Indiana",18175,county,2026-12-04,case_lab-confirmed,1
 "Washington, Indiana",18175,county,2026-12-04,case_local,1
+"Washington, Indiana",18175,county,2026-12-08,case_lab-confirmed,1
+"Washington, Indiana",18175,county,2026-12-08,case_local,1
 "Washington, Kentucky",21229,county,2026-08-21,case_lab-confirmed,5
 "Washington, Kentucky",21229,county,2026-08-21,case_local,5
 "Washington, Kentucky",21229,county,2026-08-21,case_unvaccinated,5
@@ -4807,6 +5037,10 @@ location_name,location_id,location_type,date,outcome_type,value
 "Waupaca, Wisconsin",55135,county,2026-12-01,case_local,5
 "Waupaca, Wisconsin",55135,county,2026-12-04,case_lab-confirmed,37
 "Waupaca, Wisconsin",55135,county,2026-12-04,case_local,37
+"Waupaca, Wisconsin",55135,county,2026-12-11,case_lab-confirmed,24
+"Waupaca, Wisconsin",55135,county,2026-12-11,case_local,24
+"Waushara, Wisconsin",55137,county,2026-12-08,case_lab-confirmed,1
+"Waushara, Wisconsin",55137,county,2026-12-08,case_local,1
 "Wayne, Indiana",18177,county,2026-08-30,case_lab-confirmed,1
 "Wayne, Indiana",18177,county,2026-08-30,case_local,1
 "Wayne, Indiana",18177,county,2026-09-02,case_lab-confirmed,1
@@ -4833,6 +5067,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Wayne, Indiana",18177,county,2026-12-02,case_local,4
 "Wayne, Indiana",18177,county,2026-12-04,case_lab-confirmed,2
 "Wayne, Indiana",18177,county,2026-12-04,case_local,2
+"Wayne, Indiana",18177,county,2026-12-11,case_lab-confirmed,2
+"Wayne, Indiana",18177,county,2026-12-11,case_local,2
 "Wayne, New York",36117,county,2026-09-19,case_lab-confirmed,5
 "Wayne, New York",36117,county,2026-09-19,case_local,5
 "Wayne, New York",36117,county,2026-09-26,case_lab-confirmed,1
@@ -4865,6 +5101,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Wayne, Ohio",39169,county,2026-11-24,case_local,5
 "Wayne, Ohio",39169,county,2026-12-02,case_lab-confirmed,1
 "Wayne, Ohio",39169,county,2026-12-02,case_local,1
+"Wayne, Ohio",39169,county,2026-12-10,case_lab-confirmed,7
+"Wayne, Ohio",39169,county,2026-12-10,case_local,7
 "Weber-Morgan, Utah",49057,county,2026-01-20,case_lab-confirmed,2
 "Weber-Morgan, Utah",49057,county,2026-01-20,case_local,2
 "Webster, Missouri",29225,county,2026-12-03,case_lab-confirmed,3
@@ -4896,6 +5134,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Whatcom, Washington",53073,county,2025-06-20,case_lab-confirmed,1
 "Whatcom, Washington",53073,county,2025-06-23,case_imported,1
 "Whatcom, Washington",53073,county,2025-06-23,case_lab-confirmed,1
+"Whitley, Indiana",18183,county,2026-12-07,case_lab-confirmed,1
+"Whitley, Indiana",18183,county,2026-12-07,case_local,1
 "Williams, North Dakota",38105,county,2025-04-29,case_imported,1
 "Williams, North Dakota",38105,county,2025-04-29,case_lab-confirmed,1
 "Williams, North Dakota",38105,county,2025-04-29,case_unvaccinated,1
@@ -4938,6 +5178,8 @@ location_name,location_id,location_type,date,outcome_type,value
 "Williams, North Dakota",38105,county,2026-02-03,case_lab-confirmed,1
 "Williams, North Dakota",38105,county,2026-02-03,case_local,1
 "Williams, North Dakota",38105,county,2026-02-03,case_unvaccinated,1
+"Williams, Ohio",39171,county,2026-12-10,case_lab-confirmed,1
+"Williams, Ohio",39171,county,2026-12-10,case_local,1
 "Williamson, Illinois",17199,county,2025-04-23,case_lab-confirmed,1
 "Williamson, Illinois",17199,county,2025-04-23,case_local,1
 "Williamson, Illinois",17199,county,2025-05-05,case_lab-confirmed,3
@@ -4948,10 +5190,14 @@ location_name,location_id,location_type,date,outcome_type,value
 "Williamson, Texas",48491,county,2025-08-07,case_local,2
 "Winona, Minnesota",27169,county,2026-12-03,case_lab-confirmed,1
 "Winona, Minnesota",27169,county,2026-12-03,case_local,1
+"Winona, Minnesota",27169,county,2026-12-10,case_lab-confirmed,4
+"Winona, Minnesota",27169,county,2026-12-10,case_local,4
 "Wood, Ohio",39173,county,2026-09-29,case_lab-confirmed,1
 "Wood, Ohio",39173,county,2026-09-29,case_local,1
 "Wood, Wisconsin",55141,county,2026-12-01,case_lab-confirmed,1
 "Wood, Wisconsin",55141,county,2026-12-01,case_local,1
+"Wood, Wisconsin",55141,county,2026-12-11,case_lab-confirmed,2
+"Wood, Wisconsin",55141,county,2026-12-11,case_local,2
 "Woodford, Kentucky",21239,county,2025-06-30,case_lab-confirmed,3
 "Woodford, Kentucky",21239,county,2025-06-30,case_local,3
 "Wright, Minnesota",27171,county,2026-10-15,case_lab-confirmed,3
@@ -4962,10 +5208,14 @@ location_name,location_id,location_type,date,outcome_type,value
 "Wright, Missouri",29229,county,2026-11-05,case_local,2
 "Wright, Missouri",29229,county,2026-11-19,case_lab-confirmed,3
 "Wright, Missouri",29229,county,2026-11-19,case_local,3
+"Wright, Missouri",29229,county,2026-12-10,case_lab-confirmed,1
+"Wright, Missouri",29229,county,2026-12-10,case_local,1
 "Yates, New York",36123,county,2026-09-19,case_lab-confirmed,1
 "Yates, New York",36123,county,2026-09-19,case_local,1
 "Yates, New York",36123,county,2026-09-26,case_lab-confirmed,2
 "Yates, New York",36123,county,2026-09-26,case_local,2
+"Yates, New York",36123,county,2026-12-05,case_lab-confirmed,2
+"Yates, New York",36123,county,2026-12-05,case_local,2
 "Yavapai, Arizona",4025,county,2026-07-15,case_lab-confirmed,1
 "Yavapai, Arizona",4025,county,2026-07-15,case_local,1
 "Yellowstone, Montana",30111,county,2025-06-01,case_lab-confirmed,2
@@ -5038,3 +5288,5 @@ location_name,location_id,location_type,date,outcome_type,value
 "York, Pennsylvania",42133,county,2026-11-25,case_local,3
 "York, Pennsylvania",42133,county,2026-12-04,case_lab-confirmed,1
 "York, Pennsylvania",42133,county,2026-12-04,case_local,1
+"York, Pennsylvania",42133,county,2026-12-11,case_lab-confirmed,2
+"York, Pennsylvania",42133,county,2026-12-11,case_local,2
